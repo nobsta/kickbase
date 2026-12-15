@@ -14,10 +14,10 @@
 
 {"runde":"vfa", "spieltag":[14,15,16],
 	"games" : [
-  {"spiel": "VF1", "t1": "Team1", "t2": "Team5", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
-  {"spiel": "VF2", "t1": "Team2", "t2": "Team5", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
-  {"spiel": "VF3", "t1": "Team3", "t2": "Team7", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
-  {"spiel": "VF4", "t1": "Team4", "t2": "Team8", "sp1": [0, 0, 0], "sp2": [0, 0, 0]}
+  {"spiel": "VF1", "t1": "Maestro Kloppo", "t2": "Patrick", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
+  {"spiel": "VF2", "t1": "Herbert P.", "t2": "Katapult", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
+  {"spiel": "VF3", "t1": "Ansa Josh", "t2": "Alfred Tatar", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
+  {"spiel": "VF4", "t1": "Vel12", "t2": "BomberC", "sp1": [0, 0, 0], "sp2": [0, 0, 0]}
 	]
 },
 
@@ -36,10 +36,10 @@
 
 {"runde":"vfb", "spieltag":[14,15,16],
 	"games" : [
-  {"spiel": "VF1", "t1": "Team1", "t2": "Team5", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
-  {"spiel": "VF2", "t1": "Team2", "t2": "Team5", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
-  {"spiel": "VF3", "t1": "Team3", "t2": "Team7", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
-  {"spiel": "VF4", "t1": "Team4", "t2": "Team8", "sp1": [0, 0, 0], "sp2": [0, 0, 0]}
+  {"spiel": "VF1", "t1": "Iniestbert", "t2": "gassi", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
+  {"spiel": "VF2", "t1": "Manuel Kulmer", "t2": "Quälix", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
+  {"spiel": "VF3", "t1": "Jose", "t2": "sebinator10", "sp1": [0, 0, 0], "sp2": [0, 0, 0]},
+  {"spiel": "VF4", "t1": "Glanziator", "t2": "Sir Alex", "sp1": [0, 0, 0], "sp2": [0, 0, 0]}
 	]
 },
 
