@@ -156,6 +156,105 @@
             font-size: 16px;
         }
 
+        
+        .punkte-link {
+            color: #ffffff;
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(255, 255, 255, 0.4);
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+        .punkte-link:hover {
+            border-bottom-color: #00dfa2;
+        }
+        .punkte-val {
+            font-weight: 700;
+        }
+
+        .punkte-mp {
+            color: #ffffff;
+            font-weight: 500;
+            font-size: 11px;
+            margin-left: 3px;
+        }
+        .gesamt-score {
+            font-weight: 700;
+            font-size: 13px;
+            color: #ffffff;
+        }
+
+        /* Modal-Styling */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(3px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-content {
+            background: #1a2234;
+            border: 1px solid #2d3748;
+            border-radius: 12px;
+            padding: 20px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            color: #ffffff;
+            position: relative;
+        }
+        .modal-header {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: #00dfa2;
+            border-bottom: 1px solid #2d3748;
+            padding-bottom: 8px;
+        }
+        .modal-subheader {
+            font-size: 12px;
+            color: #a0aec0;
+            margin-bottom: 14px;
+        }
+        .modal-rule-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #242f47;
+            font-size: 13px;
+        }
+        .modal-rule-row:last-child {
+            border-bottom: none;
+        }
+        .rule-label {
+            font-weight: 600;
+        }
+        .rule-range {
+            font-weight: 700;
+            color: #ffffff;
+        }
+        .close-btn {
+            background: #242f47;
+            color: #ffffff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 12px;
+            width: 100%;
+            margin-top: 16px;
+            transition: background 0.2s;
+        }
+        .close-btn:hover {
+            background: #2d3748;
+        }
+
     </style>
 </head>
 <body>
@@ -179,15 +278,15 @@
                     </div>
                     <div class="team-row highlight-red">
                         <span class="team-name col-team">Glanziator</span>
-                        <span class="col-st">804<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">990<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 804, 743, 'Glanziator', 'Maestro Kloppo')"><span class="col-st">804</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 990, 1267, 'Glanziator', 'Maestro Kloppo')"><span class="col-st">990</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">1</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Maestro Kloppo</span>
-                        <span class="col-st">743<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">1267<span class="match-punkte-inline">(3)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 743, 804, 'Maestro Kloppo', 'Glanziator')"><span class="col-st">743</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 1267, 990, 'Maestro Kloppo', 'Glanziator')"><span class="col-st">1267</span><span class="match-punkte-inline">(3)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">4</span>
                     </div>
@@ -202,15 +301,15 @@
                     </div>
                     <div class="team-row highlight-red">
                         <span class="team-name col-team">Iniestbert</span>
-                        <span class="col-st">552<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">507<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 552, 765, 'Iniestbert', 'Katapult')"><span class="col-st">552</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 507, 870, 'Iniestbert', 'Katapult')"><span class="col-st">507</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Katapult</span>
-                        <span class="col-st">765<span class="match-punkte-inline">(3)</span></span>
-                        <span class="col-st">870<span class="match-punkte-inline">(3)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 765, 552, 'Katapult', 'Iniestbert')"><span class="col-st">765</span><span class="match-punkte-inline">(3)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 870, 507, 'Katapult', 'Iniestbert')"><span class="col-st">870</span><span class="match-punkte-inline">(3)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">6</span>
                     </div>
@@ -225,15 +324,15 @@
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Vel12</span>
-                        <span class="col-st">794<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">1000<span class="match-punkte-inline">(3)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 794, 752, 'Vel12', 'sebinator10')"><span class="col-st">794</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 1000, 740, 'Vel12', 'sebinator10')"><span class="col-st">1000</span><span class="match-punkte-inline">(3)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">4</span>
                     </div>
                     <div class="team-row highlight-red">
                         <span class="team-name col-team">sebinator10</span>
-                        <span class="col-st">752<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">740<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 752, 794, 'sebinator10', 'Vel12')"><span class="col-st">752</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 740, 1000, 'sebinator10', 'Vel12')"><span class="col-st">740</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">1</span>
                     </div>
@@ -248,15 +347,15 @@
                     </div>
                     <div class="team-row highlight-red">
                         <span class="team-name col-team">Sir Alex</span>
-                        <span class="col-st">499<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">1138<span class="match-punkte-inline">(1)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 499, 728, 'Sir Alex', 'Patrick')"><span class="col-st">499</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 1138, 1086, 'Sir Alex', 'Patrick')"><span class="col-st">1138</span><span class="match-punkte-inline">(1)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">1</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Patrick</span>
-                        <span class="col-st">728<span class="match-punkte-inline">(3)</span></span>
-                        <span class="col-st">1086<span class="match-punkte-inline">(1)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 728, 499, 'Patrick', 'Sir Alex')"><span class="col-st">728</span><span class="match-punkte-inline">(3)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 1086, 1138, 'Patrick', 'Sir Alex')"><span class="col-st">1086</span><span class="match-punkte-inline">(1)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">4</span>
                     </div>
@@ -271,15 +370,15 @@
                     </div>
                     <div class="team-row highlight-red">
                         <span class="team-name col-team">gassi</span>
-                        <span class="col-st">921<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">827<span class="match-punkte-inline">(1)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 921, 1157, 'gassi', 'Alfred Tatar')"><span class="col-st">921</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 827, 904, 'gassi', 'Alfred Tatar')"><span class="col-st">827</span><span class="match-punkte-inline">(1)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">1</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Alfred Tatar</span>
-                        <span class="col-st">1157<span class="match-punkte-inline">(3)</span></span>
-                        <span class="col-st">904<span class="match-punkte-inline">(1)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 1157, 921, 'Alfred Tatar', 'gassi')"><span class="col-st">1157</span><span class="match-punkte-inline">(3)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 904, 827, 'Alfred Tatar', 'gassi')"><span class="col-st">904</span><span class="match-punkte-inline">(1)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">4</span>
                     </div>
@@ -294,15 +393,15 @@
                     </div>
                     <div class="team-row highlight-red">
                         <span class="team-name col-team">Jose</span>
-                        <span class="col-st">544<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">643<span class="match-punkte-inline">(1)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 544, 782, 'Jose', 'Ansa Josh')"><span class="col-st">544</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 643, 590, 'Jose', 'Ansa Josh')"><span class="col-st">643</span><span class="match-punkte-inline">(1)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">1</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Ansa Josh</span>
-                        <span class="col-st">782<span class="match-punkte-inline">(3)</span></span>
-                        <span class="col-st">590<span class="match-punkte-inline">(1)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 782, 544, 'Ansa Josh', 'Jose')"><span class="col-st">782</span><span class="match-punkte-inline">(3)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 590, 643, 'Ansa Josh', 'Jose')"><span class="col-st">590</span><span class="match-punkte-inline">(1)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">4</span>
                     </div>
@@ -317,15 +416,15 @@
                     </div>
                     <div class="team-row highlight-red">
                         <span class="team-name col-team">Manuel Kulmer</span>
-                        <span class="col-st">665<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">325<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 665, 732, 'Manuel Kulmer', 'Herbert P.')"><span class="col-st">665</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 325, 1433, 'Manuel Kulmer', 'Herbert P.')"><span class="col-st">325</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">1</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Herbert P.</span>
-                        <span class="col-st">732<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">1433<span class="match-punkte-inline">(3)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 732, 665, 'Herbert P.', 'Manuel Kulmer')"><span class="col-st">732</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 1433, 325, 'Herbert P.', 'Manuel Kulmer')"><span class="col-st">1433</span><span class="match-punkte-inline">(3)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">4</span>
                     </div>
@@ -340,15 +439,15 @@
                     </div>
                     <div class="team-row highlight-red">
                         <span class="team-name col-team">Quälix</span>
-                        <span class="col-st">725<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">970<span class="match-punkte-inline">(1)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 725, 684, 'Quälix', 'BomberC')"><span class="col-st">725</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 970, 908, 'Quälix', 'BomberC')"><span class="col-st">970</span><span class="match-punkte-inline">(1)</span></a></span>
                         <span class="col-st">621<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">2</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">BomberC</span>
-                        <span class="col-st">684<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">908<span class="match-punkte-inline">(1)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 684, 725, 'BomberC', 'Quälix')"><span class="col-st">684</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 908, 970, 'BomberC', 'Quälix')"><span class="col-st">908</span><span class="match-punkte-inline">(1)</span></a></span>
                         <span class="col-st">1004<span class="match-punkte-inline">(3)</span></span>
                         <span class="gesamt-stand col-total">5</span>
                     </div>
@@ -370,15 +469,15 @@
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Iniestbert</span>
-                        <span class="col-st">1241<span class="match-punkte-inline">(3)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 1241, 478, 'Iniestbert', 'gassi')"><span class="col-st">1241</span><span class="match-punkte-inline">(3)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'Iniestbert', 'gassi')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">3</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">gassi</span>
-                        <span class="col-st">478<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 478, 1241, 'gassi', 'Iniestbert')"><span class="col-st">478</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'gassi', 'Iniestbert')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
@@ -393,15 +492,15 @@
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Manuel Kulmer</span>
-                        <span class="col-st">770<span class="match-punkte-inline">(3)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 785, 486, 'Manuel Kulmer', 'Quälix')"><span class="col-st">785</span><span class="match-punkte-inline">(3)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'Manuel Kulmer', 'Quälix')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">3</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Quälix</span>
-                        <span class="col-st">486<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 486, 785, 'Quälix', 'Manuel Kulmer')"><span class="col-st">486</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'Quälix', 'Manuel Kulmer')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
@@ -416,15 +515,15 @@
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Jose</span>
-                        <span class="col-st">738<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 753, 898, 'Jose', 'sebinator10')"><span class="col-st">753</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'Jose', 'sebinator10')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">sebinator10</span>
-                        <span class="col-st">883<span class="match-punkte-inline">(3)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 898, 753, 'sebinator10', 'Jose')"><span class="col-st">898</span><span class="match-punkte-inline">(3)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'sebinator10', 'Jose')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">3</span>
                     </div>
@@ -439,15 +538,15 @@
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Glanziator</span>
-                        <span class="col-st">772<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 772, 861, 'Glanziator', 'Sir Alex')"><span class="col-st">772</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'Glanziator', 'Sir Alex')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">1</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">Sir Alex</span>
-                        <span class="col-st">861<span class="match-punkte-inline">(1)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 861, 772, 'Sir Alex', 'Glanziator')"><span class="col-st">861</span><span class="match-punkte-inline">(1)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'Sir Alex', 'Glanziator')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">1</span>
                     </div>
@@ -469,15 +568,15 @@
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">TBD</span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">TBD</span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
@@ -492,15 +591,15 @@
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">TBD</span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">TBD</span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
@@ -522,15 +621,15 @@
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">TBD</span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
                     <div class="team-row">
                         <span class="team-name col-team">TBD</span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
-                        <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
+ <span class="col-st"> <a class="punkte-link" onclick="showInfo(false, 0, 0, 'TBD', 'TBD')"><span class="col-st">0</span><span class="match-punkte-inline">(0)</span></a></span>
                         <span class="col-st">0<span class="match-punkte-inline">(0)</span></span>
                         <span class="gesamt-stand col-total">0</span>
                     </div>
@@ -550,6 +649,84 @@
             </div>
         </div>
     </div>
+<div id="infoModal" class="modal-overlay" onclick="closeModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <div class="modal-header" id="modalTitle">Matchpunkte-Kriterien</div>
+        <div class="modal-subheader" id="modalSubtitle">Paarung-Details</div>
+        
+        <div class="modal-rule-row">
+            <span class="rule-label">0 Matchpunkte:</span>
+            <span class="rule-range" id="rule0">-</span>
+        </div>
+        <div class="modal-rule-row">
+            <span class="rule-label">1 Matchpunkt:</span>
+            <span class="rule-range" id="rule1">-</span>
+        </div>
+        <div class="modal-rule-row">
+            <span class="rule-label">3 Matchpunkte:</span>
+            <span class="rule-range" id="rule3">-</span>
+        </div>
+        
+        <button class="close-btn" onclick="closeModal()">Schließen</button>
+    </div>
+</div>
+<script>
+function showInfo(isRound3, pAktiv, pGegner, nameAktiv, nameGegner) {
+    const modal = document.getElementById('infoModal');
+    const title = document.getElementById('modalTitle');
+    const subtitle = document.getElementById('modalSubtitle');
+    const r0 = document.getElementById('rule0');
+    const r1 = document.getElementById('rule1');
+    const r3 = document.getElementById('rule3');
+    
+    title.innerText = "Matchpunkte für " + nameAktiv;
+    subtitle.innerText = "Gegner: " + nameGegner + " (" + pGegner + " Pkt.)";
+    
+    if (isRound3) {
+        r0.innerText = "Bei weniger Punkten als " + pGegner;
+        r1.innerText = "Bei exakt " + pGegner + " Punkten";
+        r3.innerText = "Bei mehr Punkten als " + pGegner;
+    } else {
+        // Wenn das Spiel noch nicht stattgefunden hat
+        if (pAktiv === 0 && pGegner === 0) {
+            r0.innerText = "Beide 0 Punkte";
+            r1.innerText = "Nicht gestartet";
+            r3.innerText = "Nicht gestartet";
+            modal.style.display = 'flex';
+            return;
+        }
+
+        // PERSPEKTIVE A: Geklickter Spieler hat WENIGER oder GLEICH viele Punkte (ist der Verfolger/Gleichauf)
+        if (pAktiv <= pGegner) {
+            const huerde1Pkt = Math.ceil(pGegner * 0.85);
+            
+            r0.innerText = "< " + huerde1Pkt + " Pkt. (weniger als 85% von " + pGegner + ")";
+            r1.innerText = huerde1Pkt + " bis " + (Math.floor(pGegner * 1.15) + 1) + " Pkt. (Abstand zu " + nameGegner + " < 15%)";
+            r3.innerText = "Ab " + (Math.floor(pGegner * 1.15) + 1) + " Pkt. (15% mehr Punkte als " + nameGegner + ")";
+        } 
+        // PERSPEKTIVE B: Geklickter Spieler hat MEHR Punkte (ist der aktuelle Tagessieger)
+        else {
+            // Der Sieger benötigt die Punkte des Verlierers geteilt durch 0.85, 
+            // um zu wissen, ab wann der Abstand groß genug für 3 Punkte ist!
+            const huerde3Pkt = Math.floor(pGegner * 0.85) + 1;
+            
+            r0.innerText = "< " + huerde3Pkt + " Pkt. (weniger als 85% von " + pGegner + ")";
+            r1.innerText = huerde3Pkt + " bis " + (Math.floor(pGegner * 1.15) + 1) + " Pkt. (> 85% und < +15% von " + pGegner +")";
+            r3.innerText = "Ab " + (Math.floor(pGegner * 1.15) + 1) + " Pkt. (> " + pGegner + " +15%)";
+        }
+    }
+    
+    modal.style.display = 'flex';
+}
+
+function closeModal() {
+    document.getElementById('infoModal').style.display = 'none';
+}
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeModal();
+});
+</script>
 
 </body>
 </html>
